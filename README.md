@@ -12,7 +12,7 @@ I turn everyday problems into simple AI tools — from the data and the model al
 
 | Project | What it is | Built with |
 |---|---|---|
-| **[Maeen · مَعين](https://maeen-stepwise-study-buddy.lovable.app)** *(in development)* | A study buddy that explains lecture slides part by part, in simple dialect with real-life examples, and asks a question after each part. Built at the Namkn AI Hackathon 2026. | LLM API · Lovable |
+| **[Maeen · مَعين](https://maeen-stepwise-study-buddy.lovable.app)** | A study buddy that explains lecture slides part by part, in simple dialect with real-life examples, and asks a question after each part. Built at the Namkn AI Hackathon 2026. | LLM API · Lovable |
 | **[Smart Restaurant Recommender](https://github.com/yarasaeed10/smart-restaurant-recommender)** | RAG system that recommends restaurants from natural-language requests (team of 5). I owned the data side: dataset, embeddings, Chroma and the retriever. | LangChain · Chroma · OpenAI · Streamlit |
 | **Service Reviews Sentiment Analyzer** | Classifies customer reviews of services by sentiment (team project). | Hugging Face Transformers · Colab |
 | **[LAST CALL](https://lastcall-donut.lovable.app)** | Team product designed in Figma, then built — part of the Tarmiz UI/UX program. | Figma · Lovable |
@@ -31,7 +31,6 @@ I turn everyday problems into simple AI tools — from the data and the model al
 
 ### Right now
 
-- Developing **Maeen** with new features
 - Open to **Generative AI internships**
 
 ---
